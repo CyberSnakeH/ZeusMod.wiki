@@ -1,7 +1,7 @@
 # FAQ
 
 Short answers to the questions that come up most often. If your
-question isn't here, check [Troubleshooting](Troubleshooting.md)
+question isn't here, check [Troubleshooting](Troubleshooting)
 first, then file an issue.
 
 ---
@@ -12,7 +12,7 @@ first, then file an issue.
 
 A single-player research trainer for Icarus, built as an internal
 DLL plus an Electron desktop launcher plus a Python debug client.
-See [Home](Home.md) or [Architecture](Architecture.md).
+See [Home](Home) or [Architecture](Architecture).
 
 ### Who made this?
 
@@ -73,8 +73,8 @@ access-violation (`FPhysScene_PhysX::TickPhysScene` reading a stale
 pointer). 1.5+ hooks `IcarusFunctionLibrary::AddModifierState` at
 the source and refuses the Overburdened row — the modifier is never
 applied, no clamp to roll back, no PhysX issue. See
-[Feature Reference → No Weight](Feature-Reference.md#no-weight--weight)
-and [Hook Catalog](Hook-Catalog.md#addmodifierstate--no-weight-15).
+[Feature Reference → No Weight](Feature-Reference#no-weight--weight)
+and [Hook Catalog](Hook-Catalog#addmodifierstate--no-weight-15).
 
 ### Can I change the Speed Hack multiplier?
 
@@ -87,7 +87,7 @@ increments from the UI; the pipe accepts any float.
 Yes — the **Give Items** panel lets you spawn any row from
 `D_ItemTemplate` into the player's bag. From the pipe:
 `give <RowName>,<count>`. See
-[Feature Reference → Give Items](Feature-Reference.md#give-items--give).
+[Feature Reference → Give Items](Feature-Reference#give-items--give).
 
 ### Why doesn't the Progression panel show its own cheats?
 
@@ -133,12 +133,12 @@ changed", not long-term annotations. Labels + bookmarks persist
 Every signature we tried against Icarus broke within two patches.
 UE's reflection graph is stable enough across patches that
 name-based lookup survives most of them. See
-[Reflection Internals](Reflection-Internals.md).
+[Reflection Internals](Reflection-Internals).
 
 ### What engine version does Icarus use?
 
 Unreal Engine 4.27. ZeusMod bakes in a handful of UE-4.27-specific
-layout assumptions (see [Memory Layout](Memory-Layout.md)) that
+layout assumptions (see [Memory Layout](Memory-Layout)) that
 would need re-validation on UE5.
 
 ### Why Electron and not native Win32 for the launcher?
@@ -168,6 +168,6 @@ CyberSnake build.
 
 ## See also
 
-- [Home](Home.md) — wiki landing page.
-- [Troubleshooting](Troubleshooting.md) — symptoms and fixes.
-- [Glossary](Glossary.md) — the words this wiki uses.
+- [Home](Home) — wiki landing page.
+- [Troubleshooting](Troubleshooting) — symptoms and fixes.
+- [Glossary](Glossary) — the words this wiki uses.

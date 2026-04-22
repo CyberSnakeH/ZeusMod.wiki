@@ -170,13 +170,13 @@ Legend:
    in a separate helper (C2712 rule).
 3. Register an `InstallXHook()` function alongside the existing ones,
    and call it from the cheat-toggle path when the bool flips on.
-4. Update [Hook Catalog](Hook-Catalog.md) and [Feature
-   Reference](Feature-Reference.md).
+4. Update [Hook Catalog](Hook-Catalog) and [Feature
+   Reference](Feature-Reference).
 
 ---
 
 ## See also
 
-- [Reflection Internals](Reflection-Internals.md) — how `FindNativeFunction` walks thunks.
-- [Memory Layout](Memory-Layout.md) — struct offsets referenced above (`FModifierStateRowHandle`, `DeployableTickSubsystem +0x60`, etc.).
-- [Feature Reference](Feature-Reference.md) — player-visible effect for each hook.
+- [Reflection Internals](Reflection-Internals) — how `FindNativeFunction` walks thunks.
+- [Memory Layout](Memory-Layout) — struct offsets referenced above (`FModifierStateRowHandle`, `DeployableTickSubsystem +0x60`, etc.).
+- [Feature Reference](Feature-Reference) — player-visible effect for each hook.

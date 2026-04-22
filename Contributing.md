@@ -13,12 +13,12 @@ change, and what reviewers will look for.
 
 ## Before you start
 
-- Read [Architecture](Architecture.md) to know which component owns
+- Read [Architecture](Architecture) to know which component owns
   the change.
-- Skim [Feature Reference](Feature-Reference.md) and [Hook
-  Catalog](Hook-Catalog.md) for examples of how existing cheats are
+- Skim [Feature Reference](Feature-Reference) and [Hook
+  Catalog](Hook-Catalog) for examples of how existing cheats are
   structured.
-- Make sure you can build locally — see [Build From Source](Build-From-Source.md).
+- Make sure you can build locally — see [Build From Source](Build-From-Source).
 
 ---
 
@@ -65,7 +65,7 @@ change, and what reviewers will look for.
 - Wrap at 76–80 columns where reasonable.
 - One `#` h1 per page, sub-sections under `##` and below.
 - Cross-reference pages with relative links:
-  `[Feature Reference](Feature-Reference.md)`.
+  `[Feature Reference](Feature-Reference)`.
 
 ---
 
@@ -115,9 +115,9 @@ testing on those paths.
 ## Docs are load-bearing
 
 Changing a cheat, a hook, or the pipe surface without updating
-[Feature Reference](Feature-Reference.md), [Hook
-Catalog](Hook-Catalog.md), [Pipe Protocol](Pipe-Protocol.md), or
-[Memory Layout](Memory-Layout.md) will get the PR sent back.
+[Feature Reference](Feature-Reference), [Hook
+Catalog](Hook-Catalog), [Pipe Protocol](Pipe-Protocol), or
+[Memory Layout](Memory-Layout) will get the PR sent back.
 
 For new releases, **`CHANGELOG.md` comes first**: the release CI
 pulls release notes out of it, so the changelog entry is

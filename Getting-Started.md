@@ -114,7 +114,7 @@ python scripts\inspect.py
 ```
 
 All the commands the UI exposes are reachable from `inspect.py`. See
-[Debug Client](Debug-Client.md).
+[Debug Client](Debug-Client).
 
 ---
 
@@ -138,7 +138,7 @@ footer.
 
 ## Next steps
 
-- [**Feature Reference**](Feature-Reference.md) — what each cheat does and how it's implemented.
-- [**Debug Client**](Debug-Client.md) — drive the trainer from Python.
-- [**Architecture**](Architecture.md) — all four components in one diagram.
-- [**Troubleshooting**](Troubleshooting.md) — if Attach fails or a cheat doesn't stick.
+- [**Feature Reference**](Feature-Reference) — what each cheat does and how it's implemented.
+- [**Debug Client**](Debug-Client) — drive the trainer from Python.
+- [**Architecture**](Architecture) — all four components in one diagram.
+- [**Troubleshooting**](Troubleshooting) — if Attach fails or a cheat doesn't stick.

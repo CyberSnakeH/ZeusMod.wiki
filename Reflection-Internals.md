@@ -160,7 +160,7 @@ struct FUObjectItem {
 
 `SerialNum` is read at `+0x14`. This is one of a handful of UE 4.27
 layout assumptions ZeusMod bakes in (see
-[Memory Layout](Memory-Layout.md)). It's used when we need to insert
+[Memory Layout](Memory-Layout)). It's used when we need to insert
 a valid `FWeakObjectPtr{ObjectIndex, SerialNumber}` into an
 unreflected TArray — the Free Craft subsystem patch, for example.
 
@@ -212,6 +212,6 @@ The asymmetry makes for very fast debugging on a new game build.
 
 ## See also
 
-- [Hook Catalog](Hook-Catalog.md) — every function we resolve at runtime.
-- [Memory Layout](Memory-Layout.md) — all the non-reflected offsets.
-- [Debug Client](Debug-Client.md) — reflection walk from Python.
+- [Hook Catalog](Hook-Catalog) — every function we resolve at runtime.
+- [Memory Layout](Memory-Layout) — all the non-reflected offsets.
+- [Debug Client](Debug-Client) — reflection walk from Python.

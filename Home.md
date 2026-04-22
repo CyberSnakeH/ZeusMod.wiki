@@ -17,19 +17,19 @@
 
 | If you want to…                                 | Read this                                          |
 |--------------------------------------------------|----------------------------------------------------|
-| Install the release and toggle cheats           | [Getting Started](Getting-Started.md)              |
-| Understand how the four components fit together | [Architecture](Architecture.md)                    |
-| Build everything from source                    | [Build From Source](Build-From-Source.md)          |
-| Learn what each cheat does and how              | [Feature Reference](Feature-Reference.md)          |
-| Drive ZeusMod from the command line             | [Debug Client](Debug-Client.md)                    |
-| Extend ZeusMod with a new hook                  | [Hook Catalog](Hook-Catalog.md)                    |
-| Resolve a new UPROPERTY / UFunction at runtime  | [Reflection Internals](Reflection-Internals.md)    |
-| Speak the debug pipe protocol directly          | [Pipe Protocol](Pipe-Protocol.md)                  |
-| Look up a known struct offset                   | [Memory Layout](Memory-Layout.md)                  |
-| Diagnose a broken install or a crash            | [Troubleshooting](Troubleshooting.md)              |
-| Understand how a release gets cut               | [Release Process](Release-Process.md)              |
-| Contribute code or docs                         | [Contributing](Contributing.md)                    |
-| Skim the jargon                                 | [Glossary](Glossary.md)                            |
+| Install the release and toggle cheats           | [Getting Started](Getting-Started)              |
+| Understand how the four components fit together | [Architecture](Architecture)                    |
+| Build everything from source                    | [Build From Source](Build-From-Source)          |
+| Learn what each cheat does and how              | [Feature Reference](Feature-Reference)          |
+| Drive ZeusMod from the command line             | [Debug Client](Debug-Client)                    |
+| Extend ZeusMod with a new hook                  | [Hook Catalog](Hook-Catalog)                    |
+| Resolve a new UPROPERTY / UFunction at runtime  | [Reflection Internals](Reflection-Internals)    |
+| Speak the debug pipe protocol directly          | [Pipe Protocol](Pipe-Protocol)                  |
+| Look up a known struct offset                   | [Memory Layout](Memory-Layout)                  |
+| Diagnose a broken install or a crash            | [Troubleshooting](Troubleshooting)              |
+| Understand how a release gets cut               | [Release Process](Release-Process)              |
+| Contribute code or docs                         | [Contributing](Contributing)                    |
+| Skim the jargon                                 | [Glossary](Glossary)                            |
 
 ---
 
@@ -77,22 +77,22 @@ not require a rebuild.
 
 ## Wiki map
 
-- [Home](Home.md) — *you are here*
-- [Getting Started](Getting-Started.md)
-- [Architecture](Architecture.md)
-- [Build From Source](Build-From-Source.md)
-- [Desktop App](Desktop-App.md)
-- [Feature Reference](Feature-Reference.md)
-- [Hook Catalog](Hook-Catalog.md)
-- [Reflection Internals](Reflection-Internals.md)
-- [Pipe Protocol](Pipe-Protocol.md)
-- [Debug Client](Debug-Client.md)
-- [Memory Layout](Memory-Layout.md)
-- [Troubleshooting](Troubleshooting.md)
-- [Release Process](Release-Process.md)
-- [Contributing](Contributing.md)
-- [FAQ](FAQ.md)
-- [Glossary](Glossary.md)
+- [Home](Home) — *you are here*
+- [Getting Started](Getting-Started)
+- [Architecture](Architecture)
+- [Build From Source](Build-From-Source)
+- [Desktop App](Desktop-App)
+- [Feature Reference](Feature-Reference)
+- [Hook Catalog](Hook-Catalog)
+- [Reflection Internals](Reflection-Internals)
+- [Pipe Protocol](Pipe-Protocol)
+- [Debug Client](Debug-Client)
+- [Memory Layout](Memory-Layout)
+- [Troubleshooting](Troubleshooting)
+- [Release Process](Release-Process)
+- [Contributing](Contributing)
+- [FAQ](FAQ)
+- [Glossary](Glossary)
 
 ---
 

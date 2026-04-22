@@ -48,7 +48,7 @@ Two pipes, two client roles:
 | `\\.\pipe\ZeusModDbg`            | DLL (DbgServer thread)          | `scripts/inspect.py`             | Reflection + memory access (read, write, scan, …)   |
 
 The two pipes share the same wire format but different command
-vocabularies — see [Pipe Protocol](Pipe-Protocol.md).
+vocabularies — see [Pipe Protocol](Pipe-Protocol).
 
 ---
 
@@ -174,7 +174,7 @@ Under the hood that looks up the class in `GObjects`, walks
 instructions to the C++ `exec` body. Result: a stable pointer that
 survives re-layout of the function within the compiled binary.
 
-See [Reflection Internals](Reflection-Internals.md).
+See [Reflection Internals](Reflection-Internals).
 
 ---
 
@@ -199,7 +199,7 @@ Anything not in this table is resolved by name or by type.
 
 ## See also
 
-- [Pipe Protocol](Pipe-Protocol.md) — the exact wire format for both pipes.
-- [Hook Catalog](Hook-Catalog.md) — one entry per MinHook detour.
-- [Reflection Internals](Reflection-Internals.md) — how `UObjectLookup` finds things.
-- [Memory Layout](Memory-Layout.md) — every resolved offset we rely on.
+- [Pipe Protocol](Pipe-Protocol) — the exact wire format for both pipes.
+- [Hook Catalog](Hook-Catalog) — one entry per MinHook detour.
+- [Reflection Internals](Reflection-Internals) — how `UObjectLookup` finds things.
+- [Memory Layout](Memory-Layout) — every resolved offset we rely on.

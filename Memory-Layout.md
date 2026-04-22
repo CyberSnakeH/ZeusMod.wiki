@@ -178,6 +178,6 @@ non-reflected offset lives here. There is no third pool.
 
 ## See also
 
-- [Reflection Internals](Reflection-Internals.md) — how the reflected offsets get resolved.
-- [Hook Catalog](Hook-Catalog.md) — who reads which offset.
-- [Debug Client](Debug-Client.md) — tools to inspect these layouts live.
+- [Reflection Internals](Reflection-Internals) — how the reflected offsets get resolved.
+- [Hook Catalog](Hook-Catalog) — who reads which offset.
+- [Debug Client](Debug-Client) — tools to inspect these layouts live.

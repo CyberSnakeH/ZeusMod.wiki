@@ -20,7 +20,7 @@ the original function to a custom wrapper. ZeusMod uses
 [MinHook](https://github.com/TsudaKageyu/minhook) to install detours.
 
 **Electron.** The Chromium + Node runtime ZeusMod's desktop launcher
-runs on. See [Desktop App](Desktop-App.md).
+runs on. See [Desktop App](Desktop-App).
 
 **`FField` / `FProperty` / `UFunction`.** The reflection types
 Unreal uses for structural data and methods. ZeusMod walks the
@@ -60,7 +60,7 @@ toolkit `electron-builder` generates into
 `ZeusMod-Setup-X.Y.Z.exe`.
 
 **Pipe protocol.** The wire format for the two named pipes. See
-[Pipe Protocol](Pipe-Protocol.md).
+[Pipe Protocol](Pipe-Protocol).
 
 **Prospect.** Icarus's term for a mission / session — loaded from the
 station and ended by finishing objectives or dying. ZeusMod only
@@ -68,7 +68,7 @@ makes sense with a live prospect.
 
 **Reflection.** UE's structural knowledge of its own classes,
 structs, functions and properties. The whole reason ZeusMod doesn't
-rely on byte signatures. See [Reflection Internals](Reflection-Internals.md).
+rely on byte signatures. See [Reflection Internals](Reflection-Internals).
 
 **SEH / Structured Exception Handling.** Windows's OS-level
 exception mechanism (`__try` / `__except`). ZeusMod uses SEH for
@@ -112,5 +112,5 @@ them via `UObjectLookup::FindClassByName` /
 
 ---
 
-See [FAQ](FAQ.md) for higher-level answers or [Home](Home.md) for
+See [FAQ](FAQ) for higher-level answers or [Home](Home) for
 the full wiki map.

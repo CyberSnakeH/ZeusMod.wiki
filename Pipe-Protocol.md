@@ -45,7 +45,7 @@ on Windows.
 <cmd>:<value>
 ```
 
-- `cmd` — one of the names listed in [Feature Reference](Feature-Reference.md#command-reference-flat-table).
+- `cmd` — one of the names listed in [Feature Reference](Feature-Reference#command-reference-flat-table).
 - `value` — a token interpreted by the cheat handler.
 
 Examples:
@@ -64,7 +64,7 @@ give:Wood,10
 dbg:<cmd>:<arg0>:<arg1>:...:<argN>
 ```
 
-- `cmd` — one of the primitives listed in [Debug Client](Debug-Client.md).
+- `cmd` — one of the primitives listed in [Debug Client](Debug-Client).
 - Args are colon-separated. Hex addresses are bare (no `0x` prefix on
   the wire). Spaces are illegal in a single arg.
 
@@ -185,7 +185,7 @@ Adding a new debug command:
    rejecting it client-side).
 3. (Optional) Add a composite wrapper if the command benefits from
    client-side orchestration (label overlays, argument defaulting).
-4. Document it in [Debug Client](Debug-Client.md).
+4. Document it in [Debug Client](Debug-Client).
 
 Adding a new cheat toggle:
 
@@ -200,6 +200,6 @@ Adding a new cheat toggle:
 
 ## See also
 
-- [Debug Client](Debug-Client.md) — the Python client that speaks this protocol.
-- [Hook Catalog](Hook-Catalog.md) — cheats and their hooks.
-- [Architecture](Architecture.md) — where the pipes fit in the bigger picture.
+- [Debug Client](Debug-Client) — the Python client that speaks this protocol.
+- [Hook Catalog](Hook-Catalog) — cheats and their hooks.
+- [Architecture](Architecture) — where the pipes fit in the bigger picture.

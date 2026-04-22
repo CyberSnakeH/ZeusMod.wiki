@@ -234,6 +234,6 @@ the layer of abstraction collapses back to a series of wire calls.
 ## See also
 
 - [`docs/INSPECT.md`](../INSPECT.md) — flat alphabetical command reference.
-- [Pipe Protocol](Pipe-Protocol.md) — wire-format spec.
-- [Reflection Internals](Reflection-Internals.md) — how the Lookup and Reflection groups resolve things.
-- [Memory Layout](Memory-Layout.md) — known offsets to pair with `readf32 / propoff / struct`.
+- [Pipe Protocol](Pipe-Protocol) — wire-format spec.
+- [Reflection Internals](Reflection-Internals) — how the Lookup and Reflection groups resolve things.
+- [Memory Layout](Memory-Layout) — known offsets to pair with `readf32 / propoff / struct`.

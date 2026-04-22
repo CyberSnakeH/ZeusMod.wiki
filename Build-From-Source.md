@@ -112,7 +112,7 @@ python scripts/inspect.py -c "character"
 python scripts/inspect.py --watch "playerinv"
 ```
 
-See [Debug Client](Debug-Client.md) for the full command catalog.
+See [Debug Client](Debug-Client) for the full command catalog.
 
 ---
 
@@ -133,7 +133,7 @@ File: `.github/workflows/release.yml`.
    installer / updater metadata / standalone zip.
 
 The first step that fails fast blocks the release. Tag format:
-`vX.Y.Z` (semver) — see [Release Process](Release-Process.md).
+`vX.Y.Z` (semver) — see [Release Process](Release-Process).
 
 ---
 
@@ -171,6 +171,6 @@ Then start again from step 2.
 
 ## See also
 
-- [Architecture](Architecture.md) — what each project produces and how they cooperate.
-- [Release Process](Release-Process.md) — tagging and shipping a new build.
-- [Contributing](Contributing.md) — coding style, commit conventions, PR expectations.
+- [Architecture](Architecture) — what each project produces and how they cooperate.
+- [Release Process](Release-Process) — tagging and shipping a new build.
+- [Contributing](Contributing) — coding style, commit conventions, PR expectations.

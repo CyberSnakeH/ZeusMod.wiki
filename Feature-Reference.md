@@ -276,12 +276,12 @@ it would in a legit session.
 For every command, `<value>` is a plain ASCII token (`0` / `1` for
 booleans, a float for multipliers, a signed int for temperature, an
 integer for hour/count). The command + value are separated by a
-colon on the wire — see [Pipe Protocol](Pipe-Protocol.md).
+colon on the wire — see [Pipe Protocol](Pipe-Protocol).
 
 ---
 
 ## See also
 
-- [Hook Catalog](Hook-Catalog.md) — every MinHook detour with its target resolution.
-- [Reflection Internals](Reflection-Internals.md) — how these UPROPERTY / UFunction lookups work.
-- [Debug Client](Debug-Client.md) — drive each cheat from Python.
+- [Hook Catalog](Hook-Catalog) — every MinHook detour with its target resolution.
+- [Reflection Internals](Reflection-Internals) — how these UPROPERTY / UFunction lookups work.
+- [Debug Client](Debug-Client) — drive each cheat from Python.

@@ -200,6 +200,6 @@ on demand.
 
 ## See also
 
-- [Architecture](Architecture.md) — where the Electron app fits.
-- [Getting Started](Getting-Started.md) — user-facing install flow.
-- [Release Process](Release-Process.md) — how releases get cut and picked up by the updater.
+- [Architecture](Architecture) — where the Electron app fits.
+- [Getting Started](Getting-Started) — user-facing install flow.
+- [Release Process](Release-Process) — how releases get cut and picked up by the updater.

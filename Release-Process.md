@@ -153,6 +153,6 @@ alone.
 
 ## See also
 
-- [Contributing](Contributing.md) — commit conventions, PR reviews.
-- [Build From Source](Build-From-Source.md) — the exact build the CI runs.
+- [Contributing](Contributing) — commit conventions, PR reviews.
+- [Build From Source](Build-From-Source) — the exact build the CI runs.
 - `CHANGELOG.md` at the repo root — canonical version history.

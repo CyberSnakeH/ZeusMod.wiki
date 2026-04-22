@@ -51,7 +51,7 @@ with the logs + the version visible in the ZeusMod titlebar.
 - The DLL was probably built with a VCRuntime the target doesn't
   ship. Ensure you built against the VS 2022 v143 toolset (matches
   the engine runtime used by retail Icarus). See
-  [Build From Source](Build-From-Source.md).
+  [Build From Source](Build-From-Source).
 
 ### Attach succeeds, cheats don't take effect
 
@@ -83,7 +83,7 @@ you're seeing it:
   should be accent-coloured, not grey).
 - If it is, the DLL version doesn't match the client — close Icarus
   and relaunch the launcher. `app/bin/IcarusInternal.dll` should be
-  1.5.0 or newer. See [Release Process](Release-Process.md) to find
+  1.5.0 or newer. See [Release Process](Release-Process) to find
   out how to read the DLL version.
 
 ### Free Craft lets me queue but the item never completes
