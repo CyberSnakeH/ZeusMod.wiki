@@ -17,7 +17,6 @@
 - [🔭 Reflection Internals](Reflection-Internals)
 - [📐 Memory Layout](Memory-Layout)
 - [📡 Pipe Protocol](Pipe-Protocol)
-- [🧬 Manual Mapping](Manual-Mapping)
 
 **Contributing**
 - [🏗️ Build From Source](Build-From-Source)
